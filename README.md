@@ -14,8 +14,8 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
 
 | Timeline | Role | Company |
 | :--- | :--- | :--- |
-| Oct 2026 – Present | **AI Engineer Fresher** | <img src="./assets/bgsv.png" width="22" height="22" align="center" alt="" />&nbsp;Bosch Global Software Technologies Vietnam |
-| Apr 2026 – Sep 2026 | **AI Engineer Intern** | <img src="./assets/heineken-badge.png" width="22" height="22" align="center" alt="" />&nbsp;HEINEKEN, Tiger Tribe Global Tech Hub |
+| Oct 2026 – Present | **AI Engineer Fresher** | <img src="./assets/bgsv.png" width="22" height="22" align="top" alt="" />&nbsp;Bosch Global Software Technologies Vietnam |
+| Apr 2026 – Sep 2026 | **AI Engineer Intern** | <img src="./assets/heineken-badge.png" width="22" height="22" align="top" alt="" />&nbsp;HEINEKEN, Tiger Tribe Global Tech Hub |
 
 ## 🏆 Competition highlights
 
