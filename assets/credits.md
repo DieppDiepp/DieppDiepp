@@ -1,6 +1,6 @@
 # Technology icons
 
-The cards embed marks from [SVG Logos](https://github.com/gilbarbara/logos) via [Iconify](https://icon-sets.iconify.design/logos/), [Simple Icons](https://simpleicons.org/) for scikit-learn, the [RunPod brand kit](https://www.runpod.io/brandkit), and [Lobe Icons](https://github.com/lobehub/lobe-icons) for the AI tools. Firestore uses the Firebase mark. Azure AKS uses the Microsoft Azure mark. SQL, LoRA, FastMCP and Azure Blob Storage use illustrative symbols. Brand names and logos belong to their respective owners.
+The cards embed marks from [SVG Logos](https://github.com/gilbarbara/logos) via [Iconify](https://icon-sets.iconify.design/logos/), [Simple Icons](https://simpleicons.org/) for scikit-learn, and [Lobe Icons](https://github.com/lobehub/lobe-icons) for the AI tools. Firestore uses the Firebase mark. Azure AKS uses the Microsoft Azure mark. SQL, LoRA, FastMCP and Azure Blob Storage use illustrative symbols. Brand names and logos belong to their respective owners.
 
 ## Lobe Icons
 

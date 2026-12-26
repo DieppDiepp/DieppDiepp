@@ -53,6 +53,8 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
 
 ## 🔬 Research
 
+**Research interest** · Reinforcement Learning with Verifiable Rewards (RLVR)
+
 - **CSoNet 2026** · First author · Accepted as paper #283<br />
   [First-Order Logic Translation and Program-of-Thought Physics Solving for Explainable Educational Question Answering with Large Language Models](https://csonet-conf.github.io/csonet26/index.php/accepted-papers/index.html#exact)
 
@@ -60,15 +62,15 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
 
 <p align="center">
   <a href="https://github.com/DieppDiepp/Exact_2026_Laplace-s_Red_Devils"><img src="./assets/model.svg" width="365" alt="Machine learning · Python, PyTorch, scikit-learn, vLLM, Unsloth, LoRA" /></a>
-  <a href="https://github.com/DieppDiepp/NongTriAI"><img src="./assets/search.svg" width="365" alt="Agents &amp; retrieval · LangChain, LangGraph, LangSmith, Gemini, MCP servers, FastMCP" /></a>
+  <a href="https://github.com/DieppDiepp/NongTriAI"><img src="./assets/search.svg" width="365" alt="Agents &amp; retrieval · LangChain, LangGraph, LangSmith, Langfuse, MCP servers, FastMCP" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/DieppDiepp/aie-blog"><img src="./assets/web.svg" width="365" alt="Web &amp; APIs · React, Vite, TypeScript, Next.js, Node.js, FastAPI" /></a>
-  <img src="./assets/cloud.svg" width="365" alt="Cloud &amp; MLOps · Google Cloud, RunPod, Azure AKS, Kubernetes, Docker, Cloudflare" />
+  <img src="./assets/cloud.svg" width="365" alt="Cloud &amp; data · Google Cloud, Azure AKS, Azure Blob Storage, Firestore, Snowflake, Pinecone, ChromaDB" />
 </p>
 <p align="center">
-  <img src="./assets/storage.svg" width="365" alt="Data stores · SQL, Snowflake, Firestore, Pinecone, ChromaDB, Azure Blob Storage" />
-  <img src="./assets/tools.svg" width="365" alt="Tools &amp; analytics · Git, Bash, Linux, Ubuntu, OAuth 2.0, Power BI" />
+  <img src="./assets/devops.svg" width="365" alt="DevOps · Docker, Kubernetes, Cloudflare, Linux, Ubuntu" />
+  <img src="./assets/tools.svg" width="365" alt="Tools &amp; analytics · Git, Bash, OAuth 2.0, SQL, Power BI" />
 </p>
 
 ## 🗺️ Selected projects
