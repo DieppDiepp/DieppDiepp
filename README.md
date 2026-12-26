@@ -12,9 +12,10 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
 
 ## 💼 Experience
 
-- **AI Engineer Fresher** · Bosch Global Software Technologies Vietnam
-- **AI Research Engineer Assistant (Part-time)** · AISIA Lab
-- **AI Engineer Intern** · HEINEKEN, Tiger Tribe Global Tech Hub
+| Timeline | Role | Company |
+| :--- | :--- | :--- |
+| Oct 2026 – Present | **AI Engineer Fresher** | Bosch Global Software Technologies Vietnam |
+| Apr 2026 – Sep 2026 | **AI Engineer Intern** | HEINEKEN, Tiger Tribe Global Tech Hub |
 
 ## 🏆 Competition highlights
 
@@ -50,35 +51,24 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
   <sub>Scholarship Routing · First place at AISC 2025 and SEAPP 2025</sub>
 </p>
 
-## 🔬 Research · EXACT 2026
+## 🔬 Research
 
-**[Laplace's Red Devils](https://github.com/DieppDiepp/Exact_2026_Laplace-s_Red_Devils)** won the challenge for explainable educational question answering. I developed the **physics solver**. I kept training examples only when their Python code produced the reference answer, then selected checkpoints by execution accuracy. At inference, five programs from the base model and five from its fine-tuned version vote on the answer before the model explains it.
-
-**First author** · [First-Order Logic Translation and Program-of-Thought Physics Solving for Explainable Educational Question Answering with Large Language Models](https://csonet-conf.github.io/csonet26/index.php/accepted-papers/index.html#exact) · Accepted at **CSoNet 2026**, paper #283.
-
-<details>
-<summary>EXACT 2026 final standings and CSoNet acceptance</summary>
-
-<p align="center">
-  <a href="./assets/exact-ranking.webp"><img src="./assets/exact-ranking.webp" width="61.8%" alt="EXACT 2026 standings with Laplace's Red Devils in first place" /></a>
-  <a href="./assets/exact-csonet.webp"><img src="./assets/exact-csonet.webp" width="36.2%" alt="Paper 283 on the CSoNet 2026 EXACT special session list" /></a>
-</p>
-
-[Participation by country and institution](./assets/exact-community.webp)
-
-</details>
+- **CSoNet 2026** · First author · Accepted as paper #283<br />
+  [First-Order Logic Translation and Program-of-Thought Physics Solving for Explainable Educational Question Answering with Large Language Models](https://csonet-conf.github.io/csonet26/index.php/accepted-papers/index.html#exact)
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <a href="https://github.com/DieppDiepp/Exact_2026_Laplace-s_Red_Devils"><img src="./assets/model.svg" width="247" alt="Machine learning with Python, PyTorch, vLLM, Unsloth and LoRA" /></a>
-  <a href="https://github.com/DieppDiepp/NongTriAI"><img src="./assets/search.svg" width="247" alt="Agents and retrieval with LangChain, LangGraph, LangSmith and Gemini" /></a>
-  <a href="https://github.com/DieppDiepp/aie-blog"><img src="./assets/web.svg" width="247" alt="Web and APIs with TypeScript, Next.js, Node.js and FastAPI" /></a>
+  <a href="https://github.com/DieppDiepp/Exact_2026_Laplace-s_Red_Devils"><img src="./assets/model.svg" width="365" alt="Machine learning · Python, PyTorch, scikit-learn, vLLM, Unsloth, LoRA" /></a>
+  <a href="https://github.com/DieppDiepp/NongTriAI"><img src="./assets/search.svg" width="365" alt="Agents &amp; retrieval · LangChain, LangGraph, LangSmith, Gemini, MCP servers, FastMCP" /></a>
 </p>
 <p align="center">
-  <img src="./assets/storage.svg" width="247" alt="Data stores including Pinecone, ChromaDB, Firestore and Azure Blob Storage" />
-  <img src="./assets/cloud.svg" width="247" alt="Cloud and MLOps with Docker, Kubernetes, Azure AKS and Cloudflare" />
-  <img src="./assets/tools.svg" width="247" alt="Analytics and tooling with SQL, Snowflake, Power BI, Git, Bash and Linux (Ubuntu)" />
+  <a href="https://github.com/DieppDiepp/aie-blog"><img src="./assets/web.svg" width="365" alt="Web &amp; APIs · React, Vite, TypeScript, Next.js, Node.js, FastAPI" /></a>
+  <img src="./assets/cloud.svg" width="365" alt="Cloud &amp; MLOps · Google Cloud, RunPod, Azure AKS, Kubernetes, Docker, Cloudflare" />
+</p>
+<p align="center">
+  <img src="./assets/storage.svg" width="365" alt="Data stores · SQL, Snowflake, Firestore, Pinecone, ChromaDB, Azure Blob Storage" />
+  <img src="./assets/tools.svg" width="365" alt="Tools &amp; analytics · Git, Bash, Linux, Ubuntu, OAuth 2.0, Power BI" />
 </p>
 
 ## 🗺️ Selected projects
