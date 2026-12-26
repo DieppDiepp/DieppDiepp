@@ -69,8 +69,8 @@ Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI 
   <img src="./assets/cloud.svg" width="365" alt="Cloud &amp; data · Google Cloud, Azure AKS, Azure Blob Storage, Firestore, Snowflake, Pinecone, ChromaDB" />
 </p>
 <p align="center">
-  <img src="./assets/devops.svg" width="365" alt="DevOps · Docker, Kubernetes, Cloudflare, Linux, Ubuntu" />
-  <img src="./assets/tools.svg" width="365" alt="Tools &amp; analytics · Git, Bash, OAuth 2.0, SQL, Power BI" />
+  <img src="./assets/devops.svg" width="365" alt="DevOps · Docker, Kubernetes, Cloudflare, Linux, Ubuntu, NGINX" />
+  <img src="./assets/tools.svg" width="365" alt="Tools &amp; analytics · Git, Bash, OAuth 2.0, SQL, Power BI, Microsoft Entra ID" />
 </p>
 
 ## 🗺️ Selected projects
