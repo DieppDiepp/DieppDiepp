@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <b>Affiliation</b> · <a href="https://en.uit.edu.vn/">University of Information Technology, VNU-HCM</a>
+  <br />
   <a href="https://aiengineerblog.com/authors/nguyen"><b>AI Engineer Blog</b></a> ·
   <a href="https://www.linkedin.com/in/nguyendsc/"><b>LinkedIn</b></a> ·
   <a href="https://en.uit.edu.vn/article/uiter-luong-dac-nguyen-journey-conquer-national-tech-competitions"><b>UIT story</b></a>
@@ -10,7 +12,7 @@
   <a href="mailto:luongdacnguyennguyen@gmail.com">luongdacnguyennguyen@gmail.com</a> · <a href="mailto:23521041@gmail.com">23521041@gmail.com</a>
 </p>
 
-Hi, I'm **Nguyên**, a Data Science student at **UIT, VNU-HCM**. I started **AI Engineer Blog** to share what I learn about language models, agents and the systems that run them.
+Hi, I'm **Lương Đắc Nguyên**, a Data Science student. I started **AI Engineer Blog** to share what I learn about language models, agents and the systems that run them.
 
 ## 💼 Experience
 
