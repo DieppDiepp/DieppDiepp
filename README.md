@@ -87,3 +87,19 @@ We built a search tool that helps students find scholarships they qualify for, c
 
 **[Nông Trí](https://github.com/DieppDiepp/NongTriAI)** · Agricultural AI<br />
 Our assistant retrieves passages from farming guides to answer questions in Vietnamese about growing coffee, durian and black pepper.
+
+## 🌏 Extracurricular activities
+
+**[Academic Club, Faculty of Information Systems, UIT](https://www.facebook.com/BHTHTTT)** · Academic Leader · Sep 2023 – Oct 2025<br />
+I led study groups and ran online and in-person exam reviews for linear algebra, probability and statistics, and database systems.
+
+**[AI4I Club, University of Economics and Law](https://www.facebook.com/AI4IC)** · Talk Show Host · Oct 2024 – Mar 2026<br />
+I hosted four of the seven episodes in the first season of *AI For All*. We explored how online stores use retrieval-augmented generation and how people use AI in education, business and finance.<br />
+[Episode 3](https://www.facebook.com/watch/?v=1473124257166350) · [Episode 4](https://www.facebook.com/watch/?v=685272757483847) · [Episode 5](https://www.facebook.com/watch/?v=1896571637848821) · [Episode 6](https://www.facebook.com/watch/?v=1139696767925281)
+
+**[Red Journey · Vietnam–China Youth Exchange](https://www.uit.edu.vn/bai-viet/uitgoglobal-sinh-vien-uit-tiep-noi-hanh-trinh-do-tai-trung-quoc-voi-nhieu-trai-nghiem-y-nghia)** · UIT Delegate & Speaker · Mar 2026<br />
+I represented UIT as one of 120 Vietnamese delegates on a study trip to China. At Hebei University of Science and Technology, I presented **AI in Renewable Energy** and discussed how Vietnamese and Chinese students could collaborate on green technology.
+
+<p align="center">
+  <a href="./assets/uit-china-exchange-2026.webp"><img src="./assets/uit-china-exchange-2026.webp" width="680" alt="Lương Đắc Nguyên presenting AI in Renewable Energy to students at Hebei University of Science and Technology in China" /></a>
+</p>
